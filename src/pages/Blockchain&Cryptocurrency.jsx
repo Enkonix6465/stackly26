@@ -438,10 +438,10 @@ export default function AIServicePage() {
 
           {/* LEFT CONTENT */}
           <div data-aos="fade-up" data-aos-delay="740">
-            <h2 className="mb-4 text-3xl font-bold leading-snug text-yellow-400 sm:text-4xl md:text-5xl sm:mb-6">
+            <h2 className="text-3xl font-bold mb-4 text-yellow-400">
               {t("blockchain.caseStudy.title")}
             </h2>
-            <h2 className="mb-4 text-3xl font-bold leading-snug text-yellow-400 sm:text-4xl md:text-5xl sm:mb-6">
+            <h2 className="text-3xl font-bold mb-4 text-yellow-400">
               {t("blockchain.caseStudy.subtitle")}
             </h2>
 

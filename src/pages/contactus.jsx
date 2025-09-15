@@ -147,7 +147,7 @@ export default function ContactHero() {
             data-aos="fade-up"
             data-aos-delay="220"
           >
-            {t("contact.hero.desc1")}{" "}
+            {t("contact.hero.desc1")} {" "}
             <span
               className="font-semibold text-yellow-400"
               data-aos="zoom-in"
@@ -155,7 +155,7 @@ export default function ContactHero() {
             >
               {t("contact.hero.desc2")}
             </span>
-            , {t("contact.hero.desc3")}
+            {" "}{t("contact.hero.desc3")}
             <span
               className="font-semibold text-yellow-400"
               data-aos="zoom-in"
@@ -235,13 +235,6 @@ export default function ContactHero() {
           data-aos-delay="420"
         >
           {/* Small Heading */}
-          <p
-            className="mb-2 font-semibold text-yellow-400 uppercase"
-            data-aos="fade-up"
-            data-aos-delay="440"
-          >
-            {t("contact.form.smallTitle")}
-          </p>
           {/* Main Heading */}
           <h2
             className={`text-3xl md:text-4xl font-extrabold mb-10 ${theme === "dark" ? "text-white" : "text-gray-900"}`}
@@ -317,14 +310,6 @@ export default function ContactHero() {
           data-aos="fade-up"
           data-aos-delay="520"
         >
-          {/* Small heading */}
-          <p
-            className="mb-2 font-semibold text-yellow-400 uppercase"
-            data-aos="fade-up"
-            data-aos-delay="540"
-          >
-            {t("contact.location.smallTitle")}
-          </p>
 
           {/* Main heading */}
           <h2

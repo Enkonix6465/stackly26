@@ -261,7 +261,16 @@ export default function Home1() {
           >
             {t("cost_estimator")}
           </h2>
-          <p>{t("hero_desc")}</p>
+          <p
+            className="mt-2 text-lg font-semibold px-4 py-2 rounded-lg"
+            style={{
+              color: theme === "dark" ? "#fff" : "#fff",
+              background: "rgba(0,0,0,0.6)",
+              textShadow: "0 2px 8px rgba(0,0,0,0.8)"
+            }}
+          >
+            {t("hero_desc")}
+          </p>
 
           <button
             onClick={() =>
@@ -313,7 +322,7 @@ export default function Home1() {
 
           {/* Filter Buttons */}
           <div
-            className="flex justify-center gap-6 mb-12"
+            className="flex flex-col sm:flex-row justify-center gap-4 sm:gap-6 mb-12"
             data-aos="fade-up"
             data-aos-delay="400"
           >

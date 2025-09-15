@@ -124,13 +124,20 @@ export default function WelcomePage() {
       <div className="relative flex items-center justify-left h-full pl-0 md:justify-start md:pl-24">
         <div className="w-full max-w-md p-6 rounded-xl shadow-lg">
           <div className="flex flex-col items-left mb-4">
-            <img src={logoImg} alt="Logo" className="h-13 w-20 mb-2" />
+            <div className="flex justify-center mb-4">
+              <span
+                className="inline-flex items-center justify-center bg-white rounded-full shadow-lg"
+                style={{ width: '170px', height: '65px', padding: '0' }}
+              >
+                <img src={logoImg} alt="Logo" style={{ width: '120px', height: '45px', objectFit: 'contain' }} />
+              </span>
+            </div>
           </div>
           {/* Heading section */}
           <div className="text-left mb-6">
-            <h3 className="text-sm uppercase tracking-widest text-yellow-400 font-semibold">
+            <h1 className="text-4xl md:text-5xl font-bold text-yellow-400">
               We Make
-            </h3>
+            </h1>
             <h1 className="text-4xl md:text-5xl font-bold text-white mt-1">
               Dream Houses
             </h1>
@@ -139,11 +146,13 @@ export default function WelcomePage() {
           {!showSignup && !showForgot ? (
             /* LOGIN FORM */
             <>
-              <h2 className="text-2xl font-bold mb-6  text-yellow-400 text-left">
+              <h2 className="text-3xl font-bold mb-6 text-yellow-400 text-center">
                 Login
               </h2>
               <form className="space-y-4" onSubmit={handleLogin}>
+                <label className="block text-white text-sm mb-1" htmlFor="loginEmail">Email</label>
                 <input
+                  id="loginEmail"
                   type="email"
                   placeholder="Email"
                   className="w-full border p-3 rounded-lg"
@@ -151,7 +160,9 @@ export default function WelcomePage() {
                   onChange={(e) => setLoginEmail(e.target.value)}
                   required
                 />
+                <label className="block text-white text-sm mb-1" htmlFor="loginPassword">Password</label>
                 <input
+                  id="loginPassword"
                   type="password"
                   placeholder="Password"
                   className="w-full border p-3 rounded-lg"
@@ -160,13 +171,15 @@ export default function WelcomePage() {
                   required
                 />
                 <div className="flex justify-between items-center text-sm">
-                  <button
-                    type="button"
-                    className="text-yellow-400 hover:underline"
-                    onClick={() => setShowForgot(true)}
-                  >
-                    Forgot password?
-                  </button>
+                  <div className="w-full flex justify-end">
+                    <button
+                      type="button"
+                      className="text-yellow-400 hover:underline"
+                      onClick={() => setShowForgot(true)}
+                    >
+                      Forgot password?
+                    </button>
+                  </div>
                 </div>
                 <button
                   type="submit"
@@ -176,24 +189,26 @@ export default function WelcomePage() {
                 </button>
               </form>
 
-              <p className="mt-4 text-sm text-white">
-                Don’t have an account?{" "}
+              <div className="mt-4 text-sm text-white">
+                <div>Don’t have an account?</div>
                 <button
-                  className="text-yellow-400 hover:underline"
+                  className="text-yellow-400 hover:underline mt-1"
                   onClick={() => setShowSignup(true)}
                 >
                   Sign up
                 </button>
-              </p>
+              </div>
             </>
           ) : showForgot ? (
             /* FORGOT PASSWORD FORM */
             <>
-              <h2 className="text-2xl font-bold mb-6  text-yellow-400 text-left">
+              <h2 className="text-3xl font-bold mb-6  text-yellow-400 text-left">
                 Reset Password
               </h2>
               <form className="space-y-4" onSubmit={handleForgotPassword}>
+                <label className="block text-white text-sm mb-1" htmlFor="forgotEmail">Email</label>
                 <input
+                  id="forgotEmail"
                   type="email"
                   placeholder="Email"
                   className="w-full border p-3 rounded-lg"
@@ -201,7 +216,9 @@ export default function WelcomePage() {
                   onChange={(e) => setForgotEmail(e.target.value)}
                   required
                 />
+                <label className="block text-white text-sm mb-1" htmlFor="forgotPassword">New Password</label>
                 <input
+                  id="forgotPassword"
                   type="password"
                   placeholder="New Password"
                   className="w-full border p-3 rounded-lg"
@@ -209,7 +226,9 @@ export default function WelcomePage() {
                   onChange={(e) => setForgotPassword(e.target.value)}
                   required
                 />
+                <label className="block text-white text-sm mb-1" htmlFor="forgotConfirm">Confirm New Password</label>
                 <input
+                  id="forgotConfirm"
                   type="password"
                   placeholder="Confirm New Password"
                   className="w-full border p-3 rounded-lg"
@@ -235,36 +254,46 @@ export default function WelcomePage() {
           ) : (
             /* SIGNUP FORM */
             <>
-              <h2 className="text-2xl font-bold text-yellow-400 mb-6">
+              <h2 className="text-3xl font-bold text-yellow-400 mb-6">
                 Sign Up
               </h2>
               <form className="space-y-4" onSubmit={handleSignup}>
                 <div className="flex gap-2">
-                  <input
-                    type="text"
-                    placeholder="First Name"
-                    className="w-1/2 border p-3 rounded-lg"
-                    value={signupData.firstName}
-                    onChange={(e) =>
-                      setSignupData({
-                        ...signupData,
-                        firstName: e.target.value,
-                      })
-                    }
-                    required
-                  />
-                  <input
-                    type="text"
-                    placeholder="Last Name"
-                    className="w-1/2 border p-3 rounded-lg"
-                    value={signupData.lastName}
-                    onChange={(e) =>
-                      setSignupData({ ...signupData, lastName: e.target.value })
-                    }
-                    required
-                  />
+                  <div className="w-1/2">
+                    <label className="block text-white text-sm mb-1" htmlFor="signupFirstName">First Name</label>
+                    <input
+                      id="signupFirstName"
+                      type="text"
+                      placeholder="First Name"
+                      className="w-full border p-3 rounded-lg"
+                      value={signupData.firstName}
+                      onChange={(e) =>
+                        setSignupData({
+                          ...signupData,
+                          firstName: e.target.value,
+                        })
+                      }
+                      required
+                    />
+                  </div>
+                  <div className="w-1/2">
+                    <label className="block text-white text-sm mb-1" htmlFor="signupLastName">Last Name</label>
+                    <input
+                      id="signupLastName"
+                      type="text"
+                      placeholder="Last Name"
+                      className="w-full border p-3 rounded-lg"
+                      value={signupData.lastName}
+                      onChange={(e) =>
+                        setSignupData({ ...signupData, lastName: e.target.value })
+                      }
+                      required
+                    />
+                  </div>
                 </div>
+                <label className="block text-white text-sm mb-1" htmlFor="signupEmail">Email</label>
                 <input
+                  id="signupEmail"
                   type="email"
                   placeholder="Email"
                   className="w-full border p-3 rounded-lg"
@@ -274,7 +303,9 @@ export default function WelcomePage() {
                   }
                   required
                 />
+                <label className="block text-white text-sm mb-1" htmlFor="signupPhone">Phone Number</label>
                 <input
+                  id="signupPhone"
                   type="tel"
                   placeholder="Phone Number"
                   className="w-full border p-3 rounded-lg"
@@ -284,7 +315,9 @@ export default function WelcomePage() {
                   }
                   required
                 />
+                <label className="block text-white text-sm mb-1" htmlFor="signupPassword">Password</label>
                 <input
+                  id="signupPassword"
                   type="password"
                   placeholder="Password"
                   className="w-full border p-3 rounded-lg"
@@ -294,7 +327,9 @@ export default function WelcomePage() {
                   }
                   required
                 />
+                <label className="block text-white text-sm mb-1" htmlFor="signupConfirmPassword">Confirm Password</label>
                 <input
+                  id="signupConfirmPassword"
                   type="password"
                   placeholder="Confirm Password"
                   className="w-full border p-3 rounded-lg"

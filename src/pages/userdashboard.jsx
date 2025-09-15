@@ -106,7 +106,7 @@ const UserDashboard = () => {
       <div
         className={`mb-6 p-4 rounded ${theme === "dark" ? "bg-[#22304a]" : "bg-gray-100"}`}
       >
-        <h2 className="mb-2 font-semibold">{t("userDashboard.userInfo")}</h2>
+  <h2 className="text-3xl font-bold mb-2">{t("userDashboard.userInfo")}</h2>
         <div>
           <strong>{t("userDashboard.firstName")}:</strong> {userInfo.firstname}
         </div>
@@ -120,7 +120,7 @@ const UserDashboard = () => {
       <div
         className={`p-4 rounded ${theme === "dark" ? "bg-[#19212c]" : "bg-gray-50"}`}
       >
-        <h2 className="mb-2 font-semibold">{t("userDashboard.quizDetails")}</h2>
+  <h2 className="text-3xl font-bold mb-2">{t("userDashboard.quizDetails")}</h2>
         <div className="mb-2">
           <strong>{t("userDashboard.currentStreak")}:</strong> {streak}
         </div>

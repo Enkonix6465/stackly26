@@ -122,7 +122,7 @@ export default function BlogDetail() {
       <div
         className={`text-center py-20 ${theme === "dark" ? "bg-black text-white" : "bg-white text-black"}`}
       >
-        <h2 className="text-2xl font-bold">{t("blogDetail.notFound")}</h2>
+  <h2 className="text-3xl font-bold">{t("blogDetail.notFound")}</h2>
         <Link to="/blog" className="block mt-4 text-yellow-400 underline">
           {t("blogDetail.backToBlogs")}
         </Link>

@@ -260,8 +260,10 @@ export default function UserDetailsSection() {
       >
         <h2
           className={clsx(
-            "text-2xl font-bold mb-4",
-            theme === "dark" ? "text-yellow-400" : "text-yellow-400",
+            "text-2xl font-bold mb-4 px-4 py-2 rounded-lg",
+            theme === "dark"
+              ? "text-black bg-yellow-400"
+              : "text-white bg-yellow-500",
           )}
         >
           User Signup Details
@@ -335,8 +337,10 @@ export default function UserDetailsSection() {
       >
         <h2
           className={clsx(
-            "text-2xl font-bold mb-4",
-            theme === "dark" ? "text-yellow-400" : "text-yellow-400",
+            "text-2xl font-bold mb-4 px-4 py-2 rounded-lg",
+            theme === "dark"
+              ? "text-black bg-yellow-400"
+              : "text-white bg-yellow-500",
           )}
         >
           Customer Packages
@@ -441,8 +445,10 @@ export default function UserDetailsSection() {
       >
         <h2
           className={clsx(
-            "text-2xl font-bold mb-4 text-center",
-            theme === "dark" ? "text-yellow-400" : "text-yellow-400",
+            "text-2xl font-bold mb-4 text-center px-4 py-2 rounded-lg",
+            theme === "dark"
+              ? "text-black bg-yellow-400"
+              : "text-white bg-yellow-500",
           )}
         >
           User Signups by Date
@@ -481,8 +487,10 @@ export default function UserDetailsSection() {
       >
         <h2
           className={clsx(
-            "text-2xl font-bold mb-4",
-            theme === "dark" ? "text-yellow-400" : "text-yellow-400",
+            "text-2xl font-bold mb-4 px-4 py-2 rounded-lg",
+            theme === "dark"
+              ? "text-black bg-yellow-400"
+              : "text-white bg-yellow-500",
           )}
         >
           Latest Projects
@@ -676,8 +684,10 @@ export default function UserDetailsSection() {
       >
         <h2
           className={clsx(
-            "text-2xl font-bold mb-4",
-            theme === "dark" ? "text-yellow-400" : "text-yellow-400",
+            "text-2xl font-bold mb-4 px-4 py-2 rounded-lg",
+            theme === "dark"
+              ? "text-black bg-yellow-400"
+              : "text-white bg-yellow-500",
           )}
         >
           Add New Blog

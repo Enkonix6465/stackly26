@@ -123,7 +123,7 @@ export default function Home2() {
     >
       {/* Hero Section */}
       <section
-        className="relative w-full h-screen overflow-hidden"
+  className="relative w-full min-h-screen overflow-hidden border-b-4 border-yellow-400 bg-[#fff] dark:bg-[#000]"
         data-aos="fade-up"
         data-aos-duration="1000"
       >
@@ -137,7 +137,7 @@ export default function Home2() {
         />
         <div className="absolute inset-0 bg-black/50"></div>
         <div
-          className="relative z-10 flex flex-col items-center justify-center h-full px-4 text-center"
+          className="relative z-10 flex flex-col items-center justify-center min-h-screen px-4 text-center"
           data-aos="fade-up"
           data-aos-duration="1000"
         >
@@ -174,14 +174,14 @@ export default function Home2() {
       <section
         className={`w-full py-16 sm:py-20 ${
           theme === "dark" ? "bg-[#000]" : "bg-[#FFF]"
-        } overflow-hidden`}
+        } overflow-hidden border-b-4 border-gray-200 dark:border-gray-700`}
         id="about-us"
       >
         <div className="grid items-center gap-12 px-4 mx-auto max-w-7xl sm:px-6 md:grid-cols-2 md:gap-16">
           {/* LEFT CONTENT */}
           <div id="about-us">
             <h2
-              className="mb-4 text-3xl font-bold leading-snug text-yellow-400 sm:text-4xl md:text-5xl sm:mb-6"
+              className="text-3xl font-bold mb-4 text-yellow-400"
               data-aos="fade-up"
               data-aos-delay="100"
             >
@@ -236,7 +236,7 @@ export default function Home2() {
       <section
         className={`w-full py-16 sm:py-20 ${
           theme === "dark" ? "bg-[#222]" : "bg-gray-100"
-        } overflow-hidden`}
+        } overflow-hidden border-b-4 border-yellow-100 dark:border-yellow-900`}
         id="before-after"
         data-aos="fade-up"
         data-aos-delay="200"
@@ -244,7 +244,7 @@ export default function Home2() {
         <div className="px-4 mx-auto text-center max-w-7xl">
           {/* Heading */}
           <h2
-            className="mb-4 text-4xl font-bold"
+            className="text-3xl font-bold mb-4"
             style={{ color: theme === "dark" ? "#fff" : "#000" }}
             data-aos="fade-up"
             data-aos-delay="200"
@@ -280,7 +280,7 @@ export default function Home2() {
 
       {/* Latest Projects Section */}
       <section
-        className={`w-full py-16 ${theme === "dark" ? "bg-[#181818]" : "bg-gray-50"} overflow-hidden`}
+  className={`w-full py-16 ${theme === "dark" ? "bg-[#181818]" : "bg-gray-50"} overflow-hidden border-b-4 border-gray-200 dark:border-gray-700`}
         id="latest-projects"
         data-aos="fade-up"
         data-aos-delay="300"
@@ -297,68 +297,34 @@ export default function Home2() {
      `}</style>
         <div className="px-4 mx-auto max-w-7xl">
           <h2
-            className="mb-8 text-4xl font-bold text-center"
+            className="text-3xl font-bold mb-8 text-center"
             style={{ color: "#facc15" }}
             data-aos="fade-up"
             data-aos-delay="300"
           >
             {t("latest_projects")}
           </h2>
-          {latestProjects && latestProjects.length > 0 ? (
-            <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-              {latestProjects.map((proj, idx) => (
-                <div
-                  key={idx}
-                  className="w-full h-64 flip-card"
-                  data-aos="fade-up"
-                  data-aos-delay={320 + idx * 40}
-                >
-                  <div
-                    className={`flip-card-inner w-full h-full ${theme === "dark" ? "" : ""}`}
-                  >
-                    <div className="flip-card-front w-full h-full overflow-hidden rounded-xl shadow-lg flex items-center justify-center bg-white dark:bg-[#232b3b]">
-                      <img
-                        src={proj.image}
-                        alt={proj.title}
-                        className="object-cover w-full h-full rounded-xl"
-                      />
-                    </div>
-                    <div
-                      className={`flip-card-back w-full h-full p-6 flex flex-col justify-center items-center rounded-xl shadow-lg ${theme === "dark" ? "bg-[#232b3b] text-white" : "bg-white text-[#22223b]"}`}
-                    >
-                      <div
-                        className="mb-2 text-xl font-bold"
-                        style={{ color: "#facc15" }}
-                      >
-                        {proj.title}
-                      </div>
-                      <div
-                        className={`text-sm mb-1 ${theme === "dark" ? "text-gray-300" : "text-gray-600"}`}
-                      >
-                        {proj.duration}
-                      </div>
-                      <div
-                        className={`mb-2 ${theme === "dark" ? "text-gray-200" : "text-gray-700"}`}
-                      >
-                        {proj.description}
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
-          ) : null}
+          <div className="text-center text-lg text-gray-700 dark:text-gray-200 max-w-2xl mx-auto mb-8">
+            <p className="text-center text-black">
+              Discover our latest completed projects, showcasing innovative design, quality construction, and client satisfaction. From modern homes to commercial spaces, each project reflects our commitment to excellence and attention to detail.
+            </p>
+            <ul className="mt-4 list-disc list-inside text-center text-black">
+              <li>Modern Residential Villa – Completed June 2025</li>
+              <li>Downtown Office Renovation – Completed April 2025</li>
+              <li>Eco-Friendly Apartment Complex – Completed January 2025</li>
+            </ul>
+          </div>
         </div>
       </section>
 
       <section
-        className={`w-full py-16 ${theme === "dark" ? "bg-[#000]" : "bg-[#fff]"} overflow-hidden`}
+  className={`w-full py-16 ${theme === "dark" ? "bg-[#000]" : "bg-[#fff]"} overflow-hidden border-b-4 border-yellow-100 dark:border-yellow-900`}
         data-aos="fade-up"
         data-aos-delay="400"
       >
         <div className="max-w-5xl px-4 mx-auto">
           <h2
-            className="mb-4 text-4xl font-bold text-center"
+            className="text-3xl font-bold mb-4 text-center"
             style={{ color: "#fed700" }}
             data-aos="fade-up"
             data-aos-delay="400"
@@ -461,7 +427,7 @@ export default function Home2() {
       <section
         className={`py-20 ${
           theme === "dark" ? "bg-[#181818]" : "bg-white"
-        } overflow-hidden`}
+        } overflow-hidden border-b-4 border-gray-200 dark:border-gray-700`}
         data-aos="fade-up"
         data-aos-delay="500"
       >
@@ -469,7 +435,7 @@ export default function Home2() {
           {/* LEFT CONTENT */}
           <div>
             <h2
-              className="mb-6 text-4xl font-bold leading-tight"
+              className="text-3xl font-bold mb-6 leading-tight"
               style={{ color: "#facc15" }} // yellow-400
               data-aos="fade-up"
               data-aos-delay="500"

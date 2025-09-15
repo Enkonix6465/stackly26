@@ -442,10 +442,10 @@ export default function AIServicePage() {
           {/* LEFT CONTENT */}
           <div data-aos="fade-up" data-aos-delay="740">
             <h2 className="mb-4 text-3xl font-bold leading-snug text-yellow-400 sm:text-4xl md:text-5xl sm:mb-6">
-              {t("interiorFitout.caseStudy.title")}
+            {t("interiorFitout.caseStudy.title")}
             </h2>
             <h2 className="mb-4 text-3xl font-bold leading-snug text-yellow-400 sm:text-4xl md:text-5xl sm:mb-6">
-              {t("interiorFitout.caseStudy.subtitle")}
+            {t("interiorFitout.caseStudy.subtitle")}
             </h2>
 
             <p
